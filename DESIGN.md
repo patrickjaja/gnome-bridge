@@ -493,14 +493,18 @@ x11-bridge grammar (extracted from `_mapKey` in `cu_linux_executor.js`):
 ```
 spec     := token ("+" token)*
 token    := modifier | keyname
-modifier := ctrl | control | alt | shift | super | meta | cmd | command
+modifier := ctrl | control | lctrl | lcontrol | rctrl | rcontrol | alt | option
+           | shift | lshift | rshift | super | meta | cmd | command | win | windows
 keyname  := <CU key-name> | <single literal char>
 ```
 
 - Case-insensitive; base key is the last non-modifier token.
-- Modifier aliases: `cmd`/`command`/`meta` -> `super`; `control` -> `ctrl`.
+- Modifier aliases: `cmd`/`command`/`meta`/`win`/`windows` -> `super`;
+  `option` -> `alt`; `control`/`lctrl`/`lcontrol`/`rctrl`/`rcontrol` -> `ctrl`;
+  `lshift`/`rshift` -> `shift` (left and right variants press the one
+  left-hand modifier).
 - CU key-names (token -> X keysym name): `enter`/`return`->Return,
-  `backspace`->BackSpace, `delete`->Delete, `escape`/`esc`->Escape, `tab`->Tab,
+  `backspace`->BackSpace, `delete`/`del`->Delete, `escape`/`esc`->Escape, `tab`->Tab,
   `space`/` `->space, arrows, `home`/`end`, `pageup`/`page_up`->Prior,
   `pagedown`/`page_down`->Next, `capslock`->Caps_Lock. Anything else resolves as
   a keysym by char/name.

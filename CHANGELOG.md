@@ -4,6 +4,16 @@ All notable changes to this project are documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
+## 2026-12-11
+
+### Added
+
+- `key-sequence` and `hold-key` accept the key names the Claude Desktop key
+  parser accepts: `win` and `windows` (as `super`), `option` (as `alt`),
+  `lctrl`, `lcontrol`, `rctrl`, `rcontrol` (as `ctrl`), `lshift`, `rshift` (as
+  `shift`) and `del` (as `delete`). The left and right variants press the one
+  left-hand modifier.
+
 ## 2026-11-12 (0.2.1)
 
 ### Fixed
