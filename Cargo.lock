@@ -426,7 +426,7 @@ checksum = "d0a5c400df2834b80a4c3327b3aad3a4c4cd4de0629063962b03235697506a28"
 [[package]]
 name = "cu-atspi"
 version = "0.1.0"
-source = "git+https://github.com/patrickjaja/cu-atspi?rev=f5da3a93553fc4c9907a5232223bf1fe1150d3bc#f5da3a93553fc4c9907a5232223bf1fe1150d3bc"
+source = "git+https://github.com/patrickjaja/cu-atspi?rev=581e769b2df1ca34c5839f6616ed0e2710f9702b#581e769b2df1ca34c5839f6616ed0e2710f9702b"
 dependencies = [
  "atspi-common",
  "clap",

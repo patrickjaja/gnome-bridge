@@ -20,7 +20,7 @@ serde_json = { version = "1.0.149", default-features = false, features = ["std"]
 tokio = { version = "1.52.3", features = ["io-util", "macros", "net", "rt-multi-thread", "signal", "sync", "time"], default-features = false }
 libc = { version = "0.2.186", default-features = false, features = ["std"] }
 xkeysym = "0.2.1"
-cu-atspi = { git = "https://github.com/patrickjaja/cu-atspi", rev = "f5da3a93553fc4c9907a5232223bf1fe1150d3bc", features = ["clap"] }
+cu-atspi = { git = "https://github.com/patrickjaja/cu-atspi", rev = "581e769b2df1ca34c5839f6616ed0e2710f9702b", features = ["clap"] }
 # Shared Computer Use overlay for the `overlay` subcommand: only the XWayland
 # backend (Mutter has no layer-shell), pinned by rev like cu-atspi.
 cu-overlay = { git = "https://github.com/patrickjaja/cu-overlay", rev = "dce9e85efec3f832e9bfb4c2e23bb213381b3c10", default-features = false, features = ["x11"] }
