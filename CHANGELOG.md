@@ -14,6 +14,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
   `shift`) and `del` (as `delete`). The left and right variants press the one
   left-hand modifier.
 
+### Changed
+
+- `cu-atspi` pinned to f5da3a9: the shared secret-label rule withholds the
+  value of many more elements (codes, keys, credentials, "password" in more
+  languages), so more `ax-find` elements report `value_redacted: true`. The
+  JSON schema is unchanged.
+
 ## 2026-11-12 (0.2.1)
 
 ### Fixed
