@@ -97,7 +97,7 @@ gnome-portal-bridge session-end
 
 Every subcommand except `overlay` is short-lived and prints one JSON object/array on stdout.
 
-`overlay` draws Claude's Computer Use glow, drawn cursor and badge (the shared
+`overlay` draws Claude's Computer Use edge indicator, drawn cursor and badge (the shared
 [cu-overlay](https://github.com/patrickjaja/cu-overlay) crate, protocol 1 on
 stdin / stdout) as click-through XWayland windows, since Mutter has no
 layer-shell. It needs XWayland (`doctor` reports

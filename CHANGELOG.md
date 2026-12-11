@@ -16,6 +16,10 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 
 ### Changed
 
+- The overlay's edge indicator is Claude Desktop 19.9903.0's (`cu-overlay`
+  dce9e85): one static 4 px rim in rgb(198,97,63) for both `look` values, no
+  blur bands and no pulse; `look: "rim"` still adds the arrow and press ring.
+  `ready.alphaModifier` now covers fades and capture hides only.
 - `cu-atspi` pinned to f5da3a9: the shared secret-label rule withholds the
   value of many more elements (codes, keys, credentials, "password" in more
   languages), so more `ax-find` elements report `value_redacted: true`. The

@@ -1,4 +1,4 @@
-//! `overlay`: Claude's Computer Use glow, drawn cursor and badge through the
+//! `overlay`: Claude's Computer Use edge indicator, drawn cursor and badge through the
 //! shared cu-overlay crate (protocol 1, JSON lines on stdin / stdout), on its
 //! XWayland backend: Mutter has no layer-shell, so the overlay is a set of
 //! override-redirect ARGB X windows with an empty input shape.
@@ -18,8 +18,9 @@
 //! mode, passes the factor 1, so `ready.outputs` is in the layout units
 //! `screens` reports. In the logical mode the crate detects the factor itself.
 //!
-//! The glow stays static (the crate's x11 default): every pulse step makes
-//! Mutter recomposite the whole output.
+//! The edge indicator is one static 4 px rim (the crate draws no blur and no
+//! pulse), so nothing makes Mutter recomposite the whole output between
+//! frames.
 //!
 //! Nothing can exclude the windows from the portal ScreenCast stream: the
 //! caller hides them around each `screenshot` / `zoom` with the protocol's

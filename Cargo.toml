@@ -23,7 +23,7 @@ xkeysym = "0.2.1"
 cu-atspi = { git = "https://github.com/patrickjaja/cu-atspi", rev = "f5da3a93553fc4c9907a5232223bf1fe1150d3bc", features = ["clap"] }
 # Shared Computer Use overlay for the `overlay` subcommand: only the XWayland
 # backend (Mutter has no layer-shell), pinned by rev like cu-atspi.
-cu-overlay = { git = "https://github.com/patrickjaja/cu-overlay", rev = "a839d796e7db6532b107e35a2f9479b22c4b16c3", default-features = false, features = ["x11"] }
+cu-overlay = { git = "https://github.com/patrickjaja/cu-overlay", rev = "dce9e85efec3f832e9bfb4c2e23bb213381b3c10", default-features = false, features = ["x11"] }
 x11rb = { version = "0.13.2", default-features = false, features = ["randr", "shape"] }
 
 [profile.release]

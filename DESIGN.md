@@ -413,7 +413,7 @@ nothing changes.
 
 ## Overlay
 
-`overlay` runs Claude's Computer Use glow, drawn cursor, press ring and badge
+`overlay` runs Claude's Computer Use edge indicator, drawn cursor, press ring and badge
 through the shared [cu-overlay](https://github.com/patrickjaja/cu-overlay)
 crate (protocol 1, JSON lines on stdin / stdout, `CLAUDE_CU_PARENT_PID`, the
 crate's exit codes), built with only its `x11` backend: Mutter has no
@@ -438,14 +438,16 @@ stdout carries protocol lines only.
   In the physical mode the overlay is drawn at 1 layout pixel = 1 physical
   pixel, so on a scale-2 monitor the arrow and badge look half as big as the
   rest of the UI.
-- **Static glow.** The crate's x11 default: every pulse step changes the
-  output-sized window's opacity and makes Mutter recomposite the whole output.
-  gnome-shell stays at ~0.1 % CPU with the glow up.
+- **Static rim.** The edge indicator is upstream's (Claude Desktop 19.9903.0)
+  one static 4 px rim in rgb(198,97,63) for both `look` values, no blur and no
+  pulse (`look: "rim"` adds the arrow and press ring), so nothing changes the
+  output-sized window between frames and Mutter does not recomposite the whole
+  output. gnome-shell stays at ~0.1 % CPU with the rim up.
 - **Captures.** Nothing excludes the windows from the portal ScreenCast
   stream. The caller hides them with `capture` (scope `all`; the ack comes
   ~50 ms after the hide), THEN runs `screenshot` / `zoom` (which waits for a
   settled fresh frame), and restores only after that returned. Measured on
-  GNOME 48 over 90 rounds (rim + arrow, glow, badge, gliding arrow, both
+  GNOME 48 over 90 rounds (rim + arrow, badge, gliding arrow, both
   monitors, one at 1.25): no capture contained the overlay. A restore sent
   while the capture command was still running (20 ms after it started) leaked
   into 10 of 10 captures: the restore must wait for the capture's result.
